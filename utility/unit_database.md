@@ -133,7 +133,7 @@ Path: Inquisition Path · Evolve in: Knight of Dusk
 Skill:
 - Base: **Silencing Soul Strike** – Deals Soul damage to one enemy (melee). Silences the target for 1 turn (Mind attack).
 - Attiva: **Judgement Chains** – Binds the target with magical chains of spiritual energy. Deals Soul damage and stuns the target for 2 turns.
-- Passiva: **Soul Mastery** – Inquisitor debuffs ignore resistances and immunities. If a target is not resistant or immune to Soul damage, damage dealt is increased by 50%.
+- Passiva: **Torture Master** – Inquisitor debuffs ignore resistances and immunities, and its Physical attacks ignore Physical Protection. If a target is not resistant or immune to Soul damage, damage dealt is increased by 50%.
 
 ### Knight of Dusk
 
@@ -703,7 +703,7 @@ Skill:
 
 Skill:
 - Base: **Death Nova** – Unleashes a burst of shadow, dealing Dark damage to the entire enemy group.
-- Attiva: **Death Coil** – Channels concentrated necrotic energy. Deals Dark damage equal to 200% of their attack to one enemy. Alternatively, can be cast on an allied Undead unit to heal them for 300% of the Necromancer's attack.
+- Attiva: **Unholy Blast** – Channels concentrated necrotic energy. Deals Dark damage equal to 200% of their attack to one enemy. Alternatively, can be cast on an allied Undead unit to heal them for 300% of the Necromancer's attack.
 - Passiva: **Necromantic Arts** – The Necromancer's mere presence empowers the dead. All allied Undead units in the group gain a flat +5 Physical damage. Furthermore, all allied units recover 5 HP every time they use a skill that deals damage.
 - Ultimate: **Unholy Pact** – A ruthless sacrifice for the greater good of the horde. Instantly kills an allied Undead unit. In exchange, the entire group gains +30% of the sacrificed unit’s Attack for 2 turns, and is healed for 30% of the sacrificed unit’s max HP.
 
@@ -771,7 +771,7 @@ Skill:
 
 ### Skeleton Champion
 
-**Kharos - Skeleton Champion - T4 - HP 320 - ATK 120 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
+**Kharos - Skeleton Champion - T4 - HP 235 - ATK 100 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
 
 Path: Melee Path · Evolve in: Death Dragon
 
@@ -782,7 +782,7 @@ Skill:
 
 ### Flesh Golem
 
-**Kharos - Flesh Golem - T4 - HP 400 - ATK 80 - INI 40 - Immunity Soul, Mind,  Poison**
+**Kharos - Flesh Golem - T4 - HP 335 - ATK 80 - INI 40 - Immunity Soul, Mind,  Poison**
 
 Path: Abomination Path · Evolve in: Death Dragon
 
@@ -804,7 +804,7 @@ Skill:
 
 ### Death Dragon
 
-**Kharos - Death Dragon - T5 - HP 600 - ATK 80 - INI 40 - Immunity Soul, Mind, Bleeding, Poison - Size 2**
+**Kharos - Death Dragon - T5 - HP 480 - ATK 80 - INI 40 - Immunity Soul, Mind, Bleeding, Poison - Size 2**
 
 Path: Masterpiece
 
@@ -821,10 +821,10 @@ Skill:
 **Kharos - Rogue - Ufficiale - HP 100 - ATK 50 - INI 60 - Dodge 15%**
 
 Skill:
-- Base: **Stab** – A quick, precise thrust dealing Physical damage to one enemy (melee).
+- Base: **Stab / Throw Dagger** – A quick, precise thrust dealing Physical damage to one enemy (melee). An enemy out of melee reach is hit by a thrown dagger instead, for 50% of Attack.
 - Attiva: **Retaliation** – Prepares for incoming strikes. Applies Retaliation to self for 1 turn. If attacked by a Physical melee attack during this time, the Rogue cancels that attack entirely and immediately strikes back at the attacker.
 - Passiva: **Subtle Insight** – Coordinates the warband's lethal methods. Bleeding and Poison damage dealt by the entire group is increased by 5. Furthermore, the Dodge chance of the group is increased by 5%.
-- Ultimate: **Vanish** – Melts into the shadows. Applies Vanish to self for 2 turns, rendering them untargetable by direct enemy skills, and instantly heals 50% of their maximum HP. While in Vanish, using Stab dispels the Vanish state but inflicts Bleeding for 1 turn equal to 100% of the damage done by Stab.
+- Ultimate: **Vanish** – Melts into the shadows. Applies Vanish to self for 2 turns, rendering them untargetable by direct enemy skills, and instantly heals 50% of their maximum HP. While in Vanish, using Stab / Throw Dagger dispels the Vanish state but inflicts Bleeding for 1 turn equal to 100% of their Attack.
 
 ### Thief
 
@@ -925,7 +925,7 @@ Skill:
 
 ### Arcanist
 
-**Kharos - Arcanist - Ufficiale - HP 75 - ATK 40 - INI 40 - Protection Mind**
+**Kharos - Arcanist - Ufficiale - HP 90 - ATK 40 - INI 60 - Protection Mind**
 
 Skill:
 - Base: **Arcane Shield** – Channels protective magic to grant a Shield equal to the Arcanist's attack value to any friendly unit.
@@ -1003,7 +1003,7 @@ Path: Infernal Path · Evolve in: Incarnation
 
 Skill:
 - Base: **Fire Rain** – Calls down a torrent of flames, dealing Fire damage to enemies in a group. Has a 20% chance to apply Burn for 1 turn, dealing secondary damage equal to 50% of the unit's attack.
-- Attiva: **Darkfire Blast** – Unleashes a dual-aspected inferno. Deals Fire damage equal to 100% of their attack to enemies in a group, immediately followed by Dark damage equal to 100% of their attack to the same group.
+- Attiva: **Darkfire Blast** – Unleashes a dual-aspected inferno. Deals Dark damage equal to 100% of their attack to enemies in a group, immediately followed by Fire damage equal to 100% of their attack to the same group.
 - Passiva: **Hell Regeneration** – Their mutated, demonically-infused physiology constantly repairs itself. Heals 45 HP at the start of their turn.
 
 ### Demon Host
@@ -1019,7 +1019,7 @@ Skill:
 
 ### Primal Druid
 
-**Kharos - Primal Druid - T4 - HP 240 - ATK 100 - INI 50 - Protection Physical**
+**Kharos - Primal Druid - T4 - HP 200 - ATK 100 - INI 50 - Protection Physical**
 
 Path: Primal Path · Evolve in: Incarnation
 
@@ -1030,7 +1030,7 @@ Skill:
 
 ### Incarnation
 
-**Kharos - Incarnation - T5 - HP 300 - ATK 120 - INI 50 - Protection Physical, Fire**
+**Kharos - Incarnation - T5 - HP 230 - ATK 120 - INI 50 - Protection Physical, Fire**
 
 Skill:
 - Base: **Rending Strike** – A brutal, mutating swipe that deals Physical damage to one enemy (melee). Has a 50% chance to apply Bleeding for 1 turn, dealing secondary damage equal to 50% of the unit's attack.
