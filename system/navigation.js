@@ -298,7 +298,7 @@ function getNavTemplate(base) {
                     <a href="${base}units/kharos/kharos_bandit.html" class="unit-link">Bandit</a>
                     <a href="${base}units/kharos/kharos_mercenary.html" class="unit-link">Mercenary</a>
                     <a href="${base}units/kharos/kharos_bomber.html" class="unit-link">Bomber</a>
-                    <a href="${base}units/kharos/kharos_veteran.html" class="unit-link">Veteran</a>
+                    <a href="${base}units/kharos/kharos_condottiere.html" class="unit-link">Condottiere</a>
                     <a href="${base}units/kharos/kharos_bounty_hunter.html" class="unit-link">Bounty Hunter</a>
                     <a href="${base}units/kharos/kharos_demolisher.html" class="unit-link">Demolisher</a>
                     <a href="${base}units/kharos/kharos_alchemist.html" class="unit-link">Alchemist</a>

@@ -398,7 +398,7 @@ Path: Elemental Path · Evolve in: Magus
 
 Skill:
 - Base: **Fireball** – The fundamental tool of destruction, now a mere basic attack. Deals Fire damage to enemies in a group.
-- Attiva: **Meteor Storm** – Rips thermal anomalies from the sky to crush the enemy formation. Deals 200% of attack as Fire damage to enemies in a group.
+- Attiva: **Meteor Storm** – Rips thermal anomalies from the sky to crush the enemy formation. Deals 150% of attack as Fire damage to enemies in a group.
 - Passiva: **Arcane Armor** – An advanced, persistent kinetic barrier. At the start of each combat turn (excluding its own), the Thaumaturge gains 40 Shield points.
 
 ### Hexarch
@@ -539,7 +539,7 @@ Skill:
 
 Skill:
 - Base: **Cannon Shot** – Fires a massive explosive round. Deals Physical damage to one enemy and all adjacent enemies.
-- Attiva: **Defensive Protocol** – Deploys advanced tactical plating. Grants a friendly unit 100 Shield and applies the “Reinforced” buff, granting +20% Armor.
+- Attiva: **Defensive Protocol** – Deploys advanced tactical plating. Grants a friendly unit 100 Shield and applies the “Reinforced” buff, granting +20% Armor. Also reloads the cannon.
 - Passiva: **Heavy Cannoneer** – Skills ignore up to 40% of target Armor. Uses the Marksman reload mechanic (Empty Magazine after firing, requires 1 turn without skills to clear). Reduces damage taken from non-debuff skills by a flat 10.
 - Ultimate: **Armageddon** – Unleashes the full payload of the Dragon cannon. Deals devastating Physical damage to all enemies on the battlefield.
 
@@ -849,7 +849,7 @@ Skill:
 
 **Kharos - Mercenary - T3 - HP 180 - ATK 60 - INI 50**
 
-Path: Precision Path · Evolve in: Veteran, Bounty Hunter
+Path: Precision Path · Evolve in: Condottiere, Bounty Hunter
 
 Skill:
 - Base: **Throw Knife** – Hurls a sharpened dagger with practiced accuracy, dealing Physical damage to one enemy (ranged).
@@ -858,7 +858,7 @@ Skill:
 
 ### Bomber
 
-**Kharos - Bomber - T3 - HP 160 - ATK 50 - INI 50**
+**Kharos - Bomber - T3 - HP 160 - ATK 45 - INI 50**
 
 Path: Explosives Path · Evolve in: Demolisher, Alchemist
 
@@ -867,14 +867,14 @@ Skill:
 - Attiva: **Throw Toxic Bomb** – Deploys a chemical payload. Deals Poison damage to one enemy (ranged) and all units near them. Inflicts Poison for 2 turns, dealing secondary damage equal to 50% of the Bomber's attack.
 - Passiva: **Explosion Veteran** – Having spent so much time handling explosives, they have learned how to mitigate blast impacts. Reduces damage taken by 25% from any enemy active skill that hits more than one target at a time.
 
-### Veteran
+### Condottiere
 
-**Kharos - Veteran - T4 - HP 230 - ATK 80 - INI 50**
+**Kharos - Condottiere - T4 - HP 230 - ATK 80 - INI 50**
 
 Path: Precision Path · Evolve in: Overseer
 
 Skill:
-- Base: **Throw Axe** – Hurls a heavy throwing axe, dealing Physical damage to one enemy (ranged). Has a 10% chance to apply Bleeding for 1 turn, dealing secondary damage equal to 50% of the unit's attack.
+- Base: **Throw Sharp Knife** – Hurls a razor-sharp throwing knife, dealing Physical damage to one enemy (ranged). Has a 10% chance to apply Bleeding for 1 turn, dealing secondary damage equal to 50% of the unit's attack.
 - Attiva: **Flash Bomb** – Detonates a high-intensity explosive payload. Applies the Physical Debuff Blinded to all enemies in a line (ranged) for 3 turns. While Blinded, the targets' chance to hit is lowered by 50%.
 - Passiva: **Expertise** – Their unparalleled combat mastery guarantees devastating precision. Increases Accuracy for all skills by 20%.
 
@@ -891,33 +891,33 @@ Skill:
 
 ### Demolisher
 
-**Kharos - Demolisher - T4 - HP 200 - ATK 80 - INI 50**
+**Kharos - Demolisher - T4 - HP 200 - ATK 60 - INI 50**
 
 Path: Explosives Path · Evolve in: Overseer
 
 Skill:
 - Base: **Throw High Explosive Bomb** – Deploys a devastating high-yield explosive. Deals Physical damage to one enemy (ranged) and all units in the immediate area. Has a 10% chance to Stun the targets for 1 turn.
-- Attiva: **Throw Venomous Bomb** – Launches a volatile, toxin-filled payload. Deals Poison damage to one enemy (ranged) and all units near them. Inflicts Poison for 3 turns, dealing secondary damage equal to 50% of the Demolisher's attack.
+- Attiva: **Throw Venomous Bomb** – Launches a volatile, toxin-filled payload. Deals Poison damage to one enemy (ranged) and all units near them. Inflicts Poison for 2 turns, dealing secondary damage equal to 50% of the Demolisher's attack.
 - Passiva: **Explosion Master** – Their reinforced armor and experience allow them to shrug off blast waves. Reduces damage taken by 40% from any enemy active skill that hits more than one target at a time.
 
 ### Alchemist
 
-**Kharos - Alchemist - T4 - HP 220 - ATK 80 - INI 50 - Immunity Poison**
+**Kharos - Alchemist - T4 - HP 220 - ATK 60 - INI 50 - Immunity Poison**
 
 Path: Explosives Path · Evolve in: Overseer
 
 Skill:
-- Base: **Throw Bomb** – Throws an explosive payload. Deals Physical damage to one enemy (ranged) and all units near them.
-- Attiva: **Throw Invigorating Bomb** – Deploys an aerosolized healing solution. Heals an ally (ranged) and all targets near them for 50% of the Alchemist's attack. Furthermore, grants the Powerful status, increasing the damage of affected units by 20% for 2 turns.
+- Base: **Throw Explosive Vial** – Throws an explosive vial. Deals Physical damage to one enemy (ranged) and all units near them.
+- Attiva: **Throw Invigorating Vial** – Deploys an aerosolized healing solution. Heals an ally (ranged) and all targets near them for 50% of the Alchemist's attack. Furthermore, grants the Powerful status, increasing the damage of affected units by 20% for 2 turns.
 - Passiva: **Emergency Potion** – A hidden internal vial triggers automatically. When health drops below 50%, instantly heals 50% of their maximum HP. Note: Does not prevent death if the incoming damage is lethal. Maximum 1 time per battle.
 
 ### Overseer
 
-**Kharos - Overseer - T5 - HP 300 - ATK 100 - INI 50 - Immunity Poison**
+**Kharos - Overseer - T5 - HP 300 - ATK 75 - INI 50 - Immunity Poison**
 
 Skill:
 - Base: **Throw Shrapnel Bomb** – Deals Physical damage to one enemy (ranged) and all units in the immediate area. Has a 20% chance to apply Bleeding for 1 turn, dealing secondary damage equal to 50% of the Overseer's attack.
-- Attiva: **Throw Power-Drug Bomb** – Administers a potent combat cocktail. Heals an ally (ranged) and all targets near them for 50% of attack. Grants the Drugged effect (damage +50% for 2 turns). Warning: When Drugged expires, inflicts Abstinence for 1 turn, reducing damage by 50%.
+- Attiva: **Power-Drug Vial** – Administers a potent combat cocktail. Heals an ally (ranged) and all targets near them for 50% of attack. Grants the Drugged effect (damage +50% for 2 turns). Warning: When Drugged expires, inflicts Abstinence for 1 turn, reducing damage by 50%.
 - Passiva: **Master of Tools** – The Overseer utilizes every advantage. Passives: When below 50% HP, heals 50% max HP (1/battle). Reduces damage taken by 50% from multi-target active skills. Accuracy increased by 20%. Bleeding damage increased by 10.
 - Ultimate: **Armament L-33T** – Deploys a specialized experimental warhead. Deals 50% Physical damage to one enemy (ranged) and all units near it. Inflicts Bleeding (1 turn, 50% attack) and Poison (1 turn, 50% attack).
 
@@ -1003,7 +1003,7 @@ Path: Infernal Path · Evolve in: Incarnation
 
 Skill:
 - Base: **Fire Rain** – Calls down a torrent of flames, dealing Fire damage to enemies in a group. Has a 20% chance to apply Burn for 1 turn, dealing secondary damage equal to 50% of the unit's attack.
-- Attiva: **Darkfire Blast** – Unleashes a dual-aspected inferno. Deals Dark damage equal to 100% of their attack to enemies in a group, immediately followed by Fire damage equal to 100% of their attack to the same group.
+- Attiva: **Darkfire Blast** – Unleashes a dual-aspected inferno. Deals Dark damage equal to 75% of their attack to enemies in a group, immediately followed by Fire damage equal to 75% of their attack to the same group.
 - Passiva: **Hell Regeneration** – Their mutated, demonically-infused physiology constantly repairs itself. Heals 45 HP at the start of their turn.
 
 ### Demon Host
