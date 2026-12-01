@@ -338,7 +338,7 @@ Skill:
 
 ### Prescient
 
-**Valkyrion - Prescient - T2 - HP 140 - ATK 40 - INI 55 - Dodge 5%**
+**Valkyrion - Prescient - T2 - HP 135 - ATK 40 - INI 55 - Dodge 5%**
 
 Path: Tactical Path · Evolve in: Strategist, Retaliator
 
@@ -687,7 +687,7 @@ Skill:
 
 ### Conqueror
 
-**Kharos - Conqueror - T5 - HP 350 - ATK 125 - INI 50 - Armor 20%**
+**Kharos - Conqueror - T5 - HP 310 - ATK 125 - INI 50 - Armor 20%**
 
 Skill:
 - Base: **Devastating Slash** – Deals heavy Physical damage to one enemy (melee). Has a 20% chance to Stun the target. If the target is in the backrow, the chance to stun increases to 30%.
