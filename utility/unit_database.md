@@ -554,7 +554,7 @@ Skill:
 **Kharos - Chieftain - Ufficiale - HP 150 - ATK 50 - INI 50**
 
 Skill:
-- Base: **Commanding Slash** – Slashes with their mighty axe, dealing Physical damage to one enemy (melee). The brutal cut inflicts Bleeding for 1 turn, dealing secondary damage equal to 50% of their attack.
+- Base: **Flesh Splitter** – Slashes with their mighty axe, dealing Physical damage to one enemy (melee). The brutal cut inflicts Bleeding for 1 turn, dealing secondary damage equal to 50% of their attack.
 - Attiva: **Warcry** – Unleashes a terrifying shout to rally the warband. All units in the group gain the Warcry buff, which increases damage done by 10% for 2 turns.
 - Passiva: **Intimidating Presence** – The Chieftain's sheer ferocity inspires allies and terrifies foes. Allied units in the group gain a flat +5 damage on Physical attacks. Concurrently, enemy units deal 5 less Physical damage when directly attacking the Chieftain.
 - Ultimate: **Bloodlust** – Enters a state of absolute frenzy, pushing past mortal limits. For 2 turns, the Chieftain gains +40% damage, +10 Initiative, restores 10% of any damage dealt as HP, and their HP cannot drop below 1.
@@ -728,7 +728,7 @@ Skill:
 
 ### Skeleton Archer
 
-**Kharos - Skeleton Archer - T2 - HP 90 - ATK 40 - INI 60 - Immunity Soul, Mind, Bleeding, Poison**
+**Kharos - Skeleton Archer - T2 - HP 80 - ATK 40 - INI 60 - Immunity Soul, Mind, Bleeding, Poison**
 
 Path: Ranged Path · Evolve in: Skeleton Bowman
 
@@ -760,7 +760,7 @@ Skill:
 
 ### Skeleton Bowman
 
-**Kharos - Skeleton Bowman - T3 - HP 130 - ATK 60 - INI 60 - Immunity Soul, Mind, Bleeding, Poison**
+**Kharos - Skeleton Bowman - T3 - HP 120 - ATK 60 - INI 60 - Immunity Soul, Mind, Bleeding, Poison**
 
 Path: Ranged Path · Evolve in: Skeleton Sniper
 
