@@ -42,7 +42,7 @@ Skill:
 
 ### Squire
 
-**Valkyrion - Squire - T1 - HP 100 - ATK 25 - INI 50**
+**Valkyrion - Squire - T1 - HP 120 - ATK 25 - INI 50**
 
 Path: Offensive/Defensive Path · Evolve in: Knight, Witch Hunter
 
@@ -51,7 +51,7 @@ Skill:
 
 ### Knight
 
-**Valkyrion - Knight - T2 - HP 150 - ATK 50 - INI 50**
+**Valkyrion - Knight - T2 - HP 170 - ATK 50 - INI 50**
 
 Path: Offensive/Defensive Path · Evolve in: Crusader, Paladin
 
@@ -61,7 +61,7 @@ Skill:
 
 ### Witch Hunter
 
-**Valkyrion - Witch Hunter - T2 - HP 140 - ATK 50 - INI 50 - Immunity Mind**
+**Valkyrion - Witch Hunter - T2 - HP 160 - ATK 50 - INI 50 - Immunity Mind**
 
 Path: Inquisition Path · Evolve in: Monster Hunter
 
@@ -71,7 +71,7 @@ Skill:
 
 ### Crusader
 
-**Valkyrion - Crusader - T3 - HP 200 - ATK 75 - INI 50**
+**Valkyrion - Crusader - T3 - HP 220 - ATK 75 - INI 50**
 
 Path: Offensive Path · Evolve in: Holy Avenger
 
@@ -82,7 +82,7 @@ Skill:
 
 ### Paladin
 
-**Valkyrion - Paladin - T3 - HP 175 - ATK 60 - Armor 30% - INI 70**
+**Valkyrion - Paladin - T3 - HP 195 - ATK 60 - Armor 30% - INI 70**
 
 Path: Defensive Path · Evolve in: Guardian
 
@@ -93,7 +93,7 @@ Skill:
 
 ### Monster Hunter
 
-**Valkyrion - Monster Hunter - T3 - HP 180 - ATK 75 - INI 50 - Immunity Mind - Protection Soul**
+**Valkyrion - Monster Hunter - T3 - HP 200 - ATK 75 - INI 50 - Immunity Mind - Protection Soul**
 
 Path: Inquisition Path · Evolve in: Inquisitor
 
@@ -104,7 +104,7 @@ Skill:
 
 ### Holy Avenger
 
-**Valkyrion - Holy Avenger - T4 - HP 300 - ATK 50 - INI 50**
+**Valkyrion - Holy Avenger - T4 - HP 270 - ATK 50 - INI 50**
 
 Path: Offensive Path · Evolve in: Knight of Dusk
 
@@ -115,7 +115,7 @@ Skill:
 
 ### Guardian
 
-**Valkyrion - Guardian - T4 - HP 225 - ATK 80 - Armor 30% - INI 70**
+**Valkyrion - Guardian - T4 - HP 245 - ATK 80 - Armor 30% - INI 70**
 
 Path: Defensive Path · Evolve in: Knight of Dusk
 
@@ -126,7 +126,7 @@ Skill:
 
 ### Inquisitor
 
-**Valkyrion - Inquisitor - T4 - HP 220 - ATK 100 - INI 50 - Immunity Mind, Soul - Protection Dark**
+**Valkyrion - Inquisitor - T4 - HP 240 - ATK 100 - INI 50 - Immunity Mind, Soul - Protection Dark**
 
 Path: Inquisition Path · Evolve in: Knight of Dusk
 
@@ -137,7 +137,7 @@ Skill:
 
 ### Knight of Dusk
 
-**Valkyrion - Knight of Dusk - T5 - HP 300 - ATK 125 - INI 50 - Armor 30% - Immunity Mind, Soul, Dark**
+**Valkyrion - Knight of Dusk - T5 - HP 320 - ATK 125 - INI 50 - Armor 30% - Immunity Mind, Soul, Dark**
 
 Skill:
 - Base: **Soulblaze Slash** – Deals Physical damage to all enemies in front of the unit. Additionally deals 50% of the attack as Soul damage.
@@ -180,7 +180,7 @@ Skill:
 
 ### Seer
 
-**Valkyrion - Seer - T2 - HP 65 - ATK 35 - INI 60 - Dodge 5%**
+**Valkyrion - Seer - T2 - HP 130 - ATK 35 - INI 60 - Dodge 5%**
 
 Path: Mystic Path · Evolve in: Oracle, Monk
 
@@ -201,7 +201,7 @@ Skill:
 
 ### Exorcist
 
-**Valkyrion - Exorcist - T3 - HP 150 - ATK 60 - INI 50**
+**Valkyrion - Exorcist - T3 - HP 170 - ATK 60 - INI 50**
 
 Path: Offensive Path · Evolve in: Abolisher
 
@@ -212,7 +212,7 @@ Skill:
 
 ### Oracle
 
-**Valkyrion - Oracle - T3 - HP 80 - ATK 50 - INI 60 - Dodge 10%**
+**Valkyrion - Oracle - T3 - HP 170 - ATK 50 - INI 60 - Dodge 10%**
 
 Path: Mystic Path · Evolve in: Herald
 
@@ -223,7 +223,7 @@ Skill:
 
 ### Monk
 
-**Valkyrion - Monk - T3 - HP 150 - ATK 60 - INI 50**
+**Valkyrion - Monk - T3 - HP 170 - ATK 60 - INI 50**
 
 Path: Body Path · Evolve in: Ascendant
 
@@ -245,7 +245,7 @@ Skill:
 
 ### Abolisher
 
-**Valkyrion - Abolisher - T4 - HP 200 - ATK 80 - INI 50 - Armor 15% - Immunity Dark/Mind**
+**Valkyrion - Abolisher - T4 - HP 220 - ATK 80 - INI 50 - Armor 15% - Immunity Dark/Mind**
 
 Path: Offensive Path · Evolve in: Angel
 
@@ -256,7 +256,7 @@ Skill:
 
 ### Herald
 
-**Valkyrion - Herald - T4 - HP 100 - ATK 75 - Dodge 15% - INI 60**
+**Valkyrion - Herald - T4 - HP 210 - ATK 75 - Dodge 15% - INI 60**
 
 Path: Mystic Path · Evolve in: Angel
 
@@ -267,7 +267,7 @@ Skill:
 
 ### Ascendant
 
-**Valkyrion - Ascendant - T4 - HP 200 - ATK 80 - INI 50 - Armor 15% - Immunity Dark/Mind**
+**Valkyrion - Ascendant - T4 - HP 210 - ATK 80 - INI 50 - Armor 15% - Immunity Dark/Mind**
 
 Path: Body Path · Evolve in: Angel
 
@@ -278,7 +278,7 @@ Skill:
 
 ### Angel
 
-**Valkyrion - Angel - T5 - HP 250 - ATK 100 - INI 60 - Dodge 20% - Immunity Dark/Mind/Soul**
+**Valkyrion - Angel - T5 - HP 270 - ATK 100 - INI 60 - Dodge 20% - Immunity Dark/Mind/Soul**
 
 Skill:
 - Base: **Heaven Divider** – The spear unleashes a colossal beam. Deals 100% Attack as Holy Damage to all units in a line.
@@ -300,7 +300,7 @@ Skill:
 
 ### Apprentice
 
-**Valkyrion - Apprentice - T1 - HP 35 - ATK 15 - INI 40**
+**Valkyrion - Apprentice - T1 - HP 45 - ATK 15 - INI 40**
 
 Path: Elemental Path · Evolve in: Mage, Witch
 
@@ -309,7 +309,7 @@ Skill:
 
 ### Glossant
 
-**Valkyrion - Glossant - T1 - HP 85 - ATK 20 - Dodge 5% - INI 55**
+**Valkyrion - Glossant - T1 - HP 105 - ATK 20 - Dodge 5% - INI 55**
 
 Path: Tactical Path · Evolve in: Prescient
 
@@ -318,7 +318,7 @@ Skill:
 
 ### Mage
 
-**Valkyrion - Mage - T2 - HP 65 - ATK 30 - INI 40**
+**Valkyrion - Mage - T2 - HP 75 - ATK 30 - INI 40**
 
 Path: Elemental Path · Evolve in: Wizard
 
@@ -328,7 +328,7 @@ Skill:
 
 ### Witch
 
-**Valkyrion - Witch - T2 - HP 70 - ATK 30 - INI 45**
+**Valkyrion - Witch - T2 - HP 80 - ATK 30 - INI 45**
 
 Path: Occult Path · Evolve in: Sorceress
 
@@ -338,7 +338,7 @@ Skill:
 
 ### Prescient
 
-**Valkyrion - Prescient - T2 - HP 135 - ATK 40 - INI 55 - Dodge 5%**
+**Valkyrion - Prescient - T2 - HP 155 - ATK 40 - INI 55 - Dodge 5%**
 
 Path: Tactical Path · Evolve in: Strategist, Retaliator
 
@@ -348,7 +348,7 @@ Skill:
 
 ### Wizard
 
-**Valkyrion - Wizard - T3 - HP 95 - ATK 45 - INI 40**
+**Valkyrion - Wizard - T3 - HP 105 - ATK 45 - INI 40**
 
 Path: Elemental Path · Evolve in: Thaumaturge
 
@@ -359,7 +359,7 @@ Skill:
 
 ### Sorceress
 
-**Valkyrion - Sorceress - T3 - HP 100 - ATK 45 - INI 45**
+**Valkyrion - Sorceress - T3 - HP 110 - ATK 45 - INI 45**
 
 Path: Occult Path · Evolve in: Hexarch
 
@@ -370,7 +370,7 @@ Skill:
 
 ### Strategist
 
-**Valkyrion - Strategist - T3 - HP 175 - ATK 60 - INI 60 - Dodge 10%**
+**Valkyrion - Strategist - T3 - HP 195 - ATK 60 - INI 60 - Dodge 10%**
 
 Path: Tactical Path · Evolve in: Enlightened
 
@@ -381,7 +381,7 @@ Skill:
 
 ### Retaliator
 
-**Valkyrion - Retaliator - T3 - HP 180 - ATK 70 - INI 55 - Dodge 5%**
+**Valkyrion - Retaliator - T3 - HP 200 - ATK 70 - INI 55 - Dodge 5%**
 
 Path: Retribution Path · Evolve in: Vindicator
 
@@ -392,7 +392,7 @@ Skill:
 
 ### Thaumaturge
 
-**Valkyrion - Thaumaturge - T4 - HP 125 - ATK 60 - INI 40**
+**Valkyrion - Thaumaturge - T4 - HP 135 - ATK 60 - INI 40**
 
 Path: Elemental Path · Evolve in: Magus
 
@@ -403,7 +403,7 @@ Skill:
 
 ### Hexarch
 
-**Valkyrion - Hexarch - T4 - HP 135 - ATK 60 - INI 45**
+**Valkyrion - Hexarch - T4 - HP 145 - ATK 60 - INI 45**
 
 Path: Occult Path · Evolve in: Magus
 
@@ -414,7 +414,7 @@ Skill:
 
 ### Enlightened
 
-**Valkyrion - Enlightened - T4 - HP 220 - ATK 80 - INI 60 - Dodge 10%**
+**Valkyrion - Enlightened - T4 - HP 240 - ATK 80 - INI 60 - Dodge 10%**
 
 Path: Tactical Path · Evolve in: Archon
 
@@ -425,7 +425,7 @@ Skill:
 
 ### Vindicator
 
-**Valkyrion - Vindicator - T4 - HP 230 - ATK 100 - INI 55 - Dodge 5%**
+**Valkyrion - Vindicator - T4 - HP 250 - ATK 100 - INI 55 - Dodge 5%**
 
 Path: Retribution Path · Evolve in: Archon
 
@@ -436,7 +436,7 @@ Skill:
 
 ### Magus
 
-**Valkyrion - Magus - T5 - HP 250 - ATK 80 - INI 45**
+**Valkyrion - Magus - T5 - HP 175 - ATK 80 - INI 45**
 
 Path: Champion , Elemental/Occult Path
 
@@ -448,7 +448,7 @@ Skill:
 
 ### Archon
 
-**Valkyrion - Archon - T5 - HP 280 - ATK 120 - INI 60 - Dodge 10%**
+**Valkyrion - Archon - T5 - HP 300 - ATK 120 - INI 60 - Dodge 10%**
 
 Path: Champion , Tactical/Retribution Path
 
@@ -561,7 +561,7 @@ Skill:
 
 ### Thug
 
-**Kharos - Thug - T1 - HP 120 - ATK 30 - INI 40**
+**Kharos - Thug - T1 - HP 150 - ATK 30 - INI 40**
 
 Path: Brute Path · Evolve in: Basher
 
@@ -570,7 +570,7 @@ Skill:
 
 ### Fighter
 
-**Kharos - Fighter - T1 - HP 80 - ATK 25 - INI 60**
+**Kharos - Fighter - T1 - HP 100 - ATK 25 - INI 60**
 
 Path: Agile Path · Evolve in: Raider
 
@@ -579,7 +579,7 @@ Skill:
 
 ### Basher
 
-**Kharos - Basher - T2 - HP 170 - ATK 60 - INI 40**
+**Kharos - Basher - T2 - HP 200 - ATK 60 - INI 40**
 
 Path: Brute Path · Evolve in: Mauler, Warrior
 
@@ -589,7 +589,7 @@ Skill:
 
 ### Raider
 
-**Kharos - Raider - T2 - HP 130 - ATK 50 - INI 60**
+**Kharos - Raider - T2 - HP 150 - ATK 50 - INI 60**
 
 Path: Agile Path · Evolve in: Ambusher, Rager
 
@@ -599,7 +599,7 @@ Skill:
 
 ### Mauler
 
-**Kharos - Mauler - T3 - HP 220 - ATK 90 - INI 40**
+**Kharos - Mauler - T3 - HP 250 - ATK 90 - INI 40**
 
 Path: Brute Path · Evolve in: Destroyer
 
@@ -610,7 +610,7 @@ Skill:
 
 ### Warrior
 
-**Kharos - Warrior - T3 - HP 190 - ATK 90 - INI 40 - Armor 20%**
+**Kharos - Warrior - T3 - HP 210 - ATK 90 - INI 40 - Armor 20%**
 
 Path: Brute Path · Evolve in: Champion
 
@@ -621,7 +621,7 @@ Skill:
 
 ### Ambusher
 
-**Kharos - Ambusher - T3 - HP 160 - ATK 75 - INI 60**
+**Kharos - Ambusher - T3 - HP 180 - ATK 75 - INI 60**
 
 Path: Agile Path · Evolve in: Assassin
 
@@ -632,7 +632,7 @@ Skill:
 
 ### Rager
 
-**Kharos - Rager - T3 - HP 180 - ATK 40 - INI 60**
+**Kharos - Rager - T3 - HP 200 - ATK 40 - INI 60**
 
 Path: Agile Path · Evolve in: Berserker
 
@@ -643,7 +643,7 @@ Skill:
 
 ### Destroyer
 
-**Kharos - Destroyer - T4 - HP 320 - ATK 120 - INI 40**
+**Kharos - Destroyer - T4 - HP 300 - ATK 120 - INI 40**
 
 Path: Brute Path
 
@@ -654,7 +654,7 @@ Skill:
 
 ### Champion
 
-**Kharos - Champion - T4 - HP 250 - ATK 120 - INI 40 - Armor 20%**
+**Kharos - Champion - T4 - HP 260 - ATK 120 - INI 40 - Armor 20%**
 
 Path: Brute Path
 
@@ -665,7 +665,7 @@ Skill:
 
 ### Assassin
 
-**Kharos - Assassin - T4 - HP 210 - ATK 100 - INI 60**
+**Kharos - Assassin - T4 - HP 230 - ATK 100 - INI 60**
 
 Path: Agile Path
 
@@ -676,7 +676,7 @@ Skill:
 
 ### Berserker
 
-**Kharos - Berserker - T4 - HP 230 - ATK 60 - INI 60**
+**Kharos - Berserker - T4 - HP 250 - ATK 60 - INI 60**
 
 Path: Agile Path
 
@@ -687,7 +687,7 @@ Skill:
 
 ### Conqueror
 
-**Kharos - Conqueror - T5 - HP 310 - ATK 125 - INI 50 - Armor 20%**
+**Kharos - Conqueror - T5 - HP 330 - ATK 125 - INI 50 - Armor 20%**
 
 Skill:
 - Base: **Devastating Slash** – Deals heavy Physical damage to one enemy (melee). Has a 20% chance to Stun the target. If the target is in the backrow, the chance to stun increases to 30%.
@@ -709,7 +709,7 @@ Skill:
 
 ### Skeleton
 
-**Kharos - Skeleton - T1 - HP 85 - ATK 25 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
+**Kharos - Skeleton - T1 - HP 105 - ATK 25 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
 
 Evolve in: Skeleton Fighter, Skeleton Archer
 
@@ -718,7 +718,7 @@ Skill:
 
 ### Skeleton Fighter
 
-**Kharos - Skeleton Fighter - T2 - HP 135 - ATK 50 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
+**Kharos - Skeleton Fighter - T2 - HP 155 - ATK 50 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
 
 Path: Melee/Abomination Path · Evolve in: Skeleton Warrior, Zombie
 
@@ -738,7 +738,7 @@ Skill:
 
 ### Skeleton Warrior
 
-**Kharos - Skeleton Warrior - T3 - HP 185 - ATK 75 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
+**Kharos - Skeleton Warrior - T3 - HP 205 - ATK 75 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
 
 Path: Melee Path · Evolve in: Skeleton Champion
 
@@ -749,7 +749,7 @@ Skill:
 
 ### Zombie
 
-**Kharos - Zombie - T3 - HP 235 - ATK 60 - INI 40 - Immunity Soul, Mind, Poison**
+**Kharos - Zombie - T3 - HP 255 - ATK 60 - INI 40 - Immunity Soul, Mind, Poison**
 
 Path: Abomination Path · Evolve in: Flesh Golem
 
@@ -771,7 +771,7 @@ Skill:
 
 ### Skeleton Champion
 
-**Kharos - Skeleton Champion - T4 - HP 235 - ATK 100 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
+**Kharos - Skeleton Champion - T4 - HP 255 - ATK 100 - INI 50 - Immunity Soul, Mind, Bleeding, Poison**
 
 Path: Melee Path · Evolve in: Death Dragon
 
@@ -782,7 +782,7 @@ Skill:
 
 ### Flesh Golem
 
-**Kharos - Flesh Golem - T4 - HP 335 - ATK 80 - INI 40 - Immunity Soul, Mind,  Poison**
+**Kharos - Flesh Golem - T4 - HP 355 - ATK 80 - INI 40 - Immunity Soul, Mind,  Poison**
 
 Path: Abomination Path · Evolve in: Death Dragon
 
@@ -804,7 +804,7 @@ Skill:
 
 ### Death Dragon
 
-**Kharos - Death Dragon - T5 - HP 480 - ATK 80 - INI 40 - Immunity Soul, Mind, Bleeding, Poison - Size 2**
+**Kharos - Death Dragon - T5 - HP 500 - ATK 80 - INI 40 - Immunity Soul, Mind, Bleeding, Poison - Size 2**
 
 Path: Masterpiece
 
@@ -828,7 +828,7 @@ Skill:
 
 ### Thief
 
-**Kharos - Thief - T1 - HP 80 - ATK 20 - INI 50**
+**Kharos - Thief - T1 - HP 100 - ATK 20 - INI 50**
 
 Evolve in: Bandit
 
@@ -837,7 +837,7 @@ Skill:
 
 ### Bandit
 
-**Kharos - Bandit - T2 - HP 130 - ATK 40 - INI 50**
+**Kharos - Bandit - T2 - HP 150 - ATK 40 - INI 50**
 
 Evolve in: Mercenary, Bomber
 
@@ -847,7 +847,7 @@ Skill:
 
 ### Mercenary
 
-**Kharos - Mercenary - T3 - HP 180 - ATK 60 - INI 50**
+**Kharos - Mercenary - T3 - HP 200 - ATK 60 - INI 50**
 
 Path: Precision Path · Evolve in: Condottiere, Bounty Hunter
 
@@ -869,7 +869,7 @@ Skill:
 
 ### Condottiere
 
-**Kharos - Condottiere - T4 - HP 230 - ATK 80 - INI 50**
+**Kharos - Condottiere - T4 - HP 250 - ATK 80 - INI 50**
 
 Path: Precision Path · Evolve in: Overseer
 
@@ -880,7 +880,7 @@ Skill:
 
 ### Bounty Hunter
 
-**Kharos - Bounty Hunter - T4 - HP 200 - ATK 80 - INI 50**
+**Kharos - Bounty Hunter - T4 - HP 220 - ATK 80 - INI 50**
 
 Path: Precision Path · Evolve in: Overseer
 
@@ -935,7 +935,7 @@ Skill:
 
 ### Cultist
 
-**Kharos - Cultist - T1 - HP 35 - ATK 15 - INI 40**
+**Kharos - Cultist - T1 - HP 45 - ATK 15 - INI 40**
 
 Evolve in: Warlock, Druid
 
@@ -944,7 +944,7 @@ Skill:
 
 ### Warlock
 
-**Kharos - Warlock - T2 - HP 65 - ATK 30 - INI 40**
+**Kharos - Warlock - T2 - HP 75 - ATK 30 - INI 40**
 
 Path: Infernal/Possession Path · Evolve in: Demonologist, Possessed
 
@@ -954,7 +954,7 @@ Skill:
 
 ### Druid
 
-**Kharos - Druid - T2 - HP 140 - ATK 50 - INI 50**
+**Kharos - Druid - T2 - HP 160 - ATK 50 - INI 50**
 
 Path: Primal Path · Evolve in: Feral Druid
 
@@ -964,7 +964,7 @@ Skill:
 
 ### Demonologist
 
-**Kharos - Demonologist - T3 - HP 95 - ATK 45 - INI 40**
+**Kharos - Demonologist - T3 - HP 105 - ATK 45 - INI 40**
 
 Path: Infernal Path · Evolve in: Doom Caller
 
@@ -975,7 +975,7 @@ Skill:
 
 ### Possessed
 
-**Kharos - Possessed - T3 - HP 100 - ATK 60 - INI 40 - Protection Fire**
+**Kharos - Possessed - T3 - HP 110 - ATK 60 - INI 40 - Protection Fire**
 
 Path: Possession Path · Evolve in: Demon Host
 
@@ -986,7 +986,7 @@ Skill:
 
 ### Feral Druid
 
-**Kharos - Feral Druid - T3 - HP 190 - ATK 75 - INI 50**
+**Kharos - Feral Druid - T3 - HP 210 - ATK 75 - INI 50**
 
 Path: Primal Path · Evolve in: Primal Druid
 
@@ -997,7 +997,7 @@ Skill:
 
 ### Doom Caller
 
-**Kharos - Doom Caller - T4 - HP 125 - ATK 60 - INI 40**
+**Kharos - Doom Caller - T4 - HP 135 - ATK 60 - INI 40**
 
 Path: Infernal Path · Evolve in: Incarnation
 
@@ -1008,7 +1008,7 @@ Skill:
 
 ### Demon Host
 
-**Kharos - Demon Host - T4 - HP 145 - ATK 80 - INI 40 - Protection Fire**
+**Kharos - Demon Host - T4 - HP 155 - ATK 80 - INI 40 - Protection Fire**
 
 Path: Possession Path · Evolve in: Incarnation
 
@@ -1019,7 +1019,7 @@ Skill:
 
 ### Primal Druid
 
-**Kharos - Primal Druid - T4 - HP 200 - ATK 100 - INI 50 - Protection Physical**
+**Kharos - Primal Druid - T4 - HP 220 - ATK 100 - INI 50 - Protection Physical**
 
 Path: Primal Path · Evolve in: Incarnation
 
@@ -1030,7 +1030,7 @@ Skill:
 
 ### Incarnation
 
-**Kharos - Incarnation - T5 - HP 230 - ATK 120 - INI 50 - Protection Physical, Fire**
+**Kharos - Incarnation - T5 - HP 250 - ATK 120 - INI 50 - Protection Physical, Fire**
 
 Skill:
 - Base: **Rending Strike** – A brutal, mutating swipe that deals Physical damage to one enemy (melee). Has a 50% chance to apply Bleeding for 1 turn, dealing secondary damage equal to 50% of the unit's attack.
