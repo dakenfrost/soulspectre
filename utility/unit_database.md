@@ -828,7 +828,7 @@ Skill:
 
 ### Thief
 
-**Kharos - Thief - T1 - HP 100 - ATK 20 - INI 50**
+**Kharos - Thief - T1 - HP 80 - ATK 20 - INI 50**
 
 Evolve in: Bandit
 
@@ -837,7 +837,7 @@ Skill:
 
 ### Bandit
 
-**Kharos - Bandit - T2 - HP 150 - ATK 40 - INI 50**
+**Kharos - Bandit - T2 - HP 130 - ATK 40 - INI 50**
 
 Evolve in: Mercenary, Bomber
 
@@ -847,7 +847,7 @@ Skill:
 
 ### Mercenary
 
-**Kharos - Mercenary - T3 - HP 200 - ATK 60 - INI 50**
+**Kharos - Mercenary - T3 - HP 180 - ATK 60 - INI 50**
 
 Path: Precision Path · Evolve in: Condottiere, Bounty Hunter
 
@@ -869,7 +869,7 @@ Skill:
 
 ### Condottiere
 
-**Kharos - Condottiere - T4 - HP 250 - ATK 80 - INI 50**
+**Kharos - Condottiere - T4 - HP 230 - ATK 80 - INI 50**
 
 Path: Precision Path · Evolve in: Overseer
 
@@ -880,7 +880,7 @@ Skill:
 
 ### Bounty Hunter
 
-**Kharos - Bounty Hunter - T4 - HP 220 - ATK 80 - INI 50**
+**Kharos - Bounty Hunter - T4 - HP 200 - ATK 80 - INI 50**
 
 Path: Precision Path · Evolve in: Overseer
 
