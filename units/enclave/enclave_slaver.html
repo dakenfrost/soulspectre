@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Slaver</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Slaver",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Watchers of the Woods - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Slaver"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Slaver coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 180,
+    "atk": 80,
+    "ini": 60
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Harpoon Shot",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (ranged). Has a <strong>20% chance</strong> to apply the <span class=\"dmg-phys\">Physical</span> debuff <span class=\"highlight-debuff\">Pinned Down</span> for 1 turn: the target cannot use melee skills."
+    },
+    {
+      "type": "active",
+      "name": "Bolas Net",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>50% of Attack</strong> to one enemy (ranged) and entangles it in a net for 1 turn: the target cannot use <span class=\"dmg-phys\">Physical</span> skills, melee or ranged. The net always lands, but has no effect on Bosses and Large or bigger enemies."
+    },
+    {
+      "type": "passive",
+      "name": "Trapping Steel Wire",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Every skill the Slaver uses also applies the <span class=\"dmg-phys\">Physical</span> debuff <span class=\"highlight-debuff\">Trapping Wire</span> to the target for 2 turns: <strong>-10 Initiative</strong> (minimum 10), stacking up to <strong>3 times</strong> (-30). A new hit at full stacks only refreshes the duration."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

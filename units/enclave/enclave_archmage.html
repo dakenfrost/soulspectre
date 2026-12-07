@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Archmage</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Archmage",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Seekers of the Arcane - Tier 5",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Archmage"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Archmage coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 160,
+    "atk": 70,
+    "ini": 45,
+    "protection": "Earth, Fire, Ice, Air"
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Mighty Shatter",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-earth\">Earth</span> damage equal to <strong>100% of Attack</strong> to all enemies and applies <strong>Shattered Armor</strong> for 2 turns: <strong>-30% Armor</strong>."
+    },
+    {
+      "type": "active",
+      "name": "Mighty Tempest",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-air\">Air</span> damage equal to <strong>150% of Attack</strong> to all enemies, with a <strong>15% chance</strong> to Stun each one for 1 turn."
+    },
+    {
+      "type": "passive",
+      "name": "Ageless Expertise",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "At the start of every round, gains <strong>+40% Dodge</strong> until it successfully dodges a hit. A conjured ward of stone also gives <strong>30% Armor</strong> against <span class=\"dmg-phys\">Physical</span> attacks."
+    },
+    {
+      "type": "ultimate",
+      "name": "FlameFrost Nova",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Deals <span class=\"dmg-fire\">Fire</span> damage equal to <strong>100% of Attack</strong> and <span class=\"dmg-frost\">Ice</span> damage equal to <strong>100% of Attack</strong> to all enemies. Each enemy hit has a <strong>20% chance</strong> to be <strong>Frozen</strong> (<span class=\"dmg-frost\">Ice</span>) for 1 turn: it skips its turn."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

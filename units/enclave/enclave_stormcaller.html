@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Stormcaller</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Stormcaller",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Seekers of the Arcane - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Stormcaller"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Stormcaller coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 125,
+    "atk": 60,
+    "ini": 45,
+    "immunity": "Air"
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Typhon",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-air\">Air</span> damage equal to <strong>100% of Attack</strong> to all enemies."
+    },
+    {
+      "type": "active",
+      "name": "Tempest",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-air\">Air</span> damage equal to <strong>150% of Attack</strong> to all enemies, with a <strong>15% chance</strong> to Stun each one for 1 turn."
+    },
+    {
+      "type": "passive",
+      "name": "Static Shock",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Whenever an enemy hits the Stormcaller with a direct damage skill, it has a <strong>15% chance</strong> to be Stunned for 1 turn."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

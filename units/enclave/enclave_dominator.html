@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Dominator</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Dominator",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Officer (Mage)",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Dominator"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Dominator coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 70,
+    "atk": 40,
+    "ini": 40
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Mind Break",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-mind\">Mind</span> damage to one enemy (ranged), with a <strong>50% chance</strong> to apply Fear for 1 turn. If the target is protected against <span class=\"dmg-mind\">Mind</span>, it is Paralyzed (<span class=\"dmg-mind\">Mind</span>) for 1 turn instead."
+    },
+    {
+      "type": "active",
+      "name": "Control Mind",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Choose any living unit, ally or enemy, that is not immune to <span class=\"dmg-mind\">Mind</span>: it takes an <strong>extra turn</strong> right now, and you control it (it fights for your side during that turn, Ultimate included). A unit protected against <span class=\"dmg-mind\">Mind</span> deals only <strong>50% damage</strong> during that turn. No effect on bosses."
+    },
+    {
+      "type": "passive",
+      "name": "Mind Ward",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "The whole party is protected against <span class=\"dmg-mind\">Mind</span>. At the start of each of their turns, allies gain <strong>3 Shield</strong>."
+    },
+    {
+      "type": "ultimate",
+      "name": "Possess Body",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Choose a dead enemy: it rises with <strong>50% of its maximum HP</strong> and fights for your side from its own position. No effect on bosses or on units that are only downed and can get back up."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Master of Chains</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Master of Chains",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Keepers of the Spirits - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Master of Chains"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Master of Chains coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 125,
+    "atk": 60,
+    "ini": 35
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Summon Kobold",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Summons a <strong>Kobold Fighter</strong> on any allied cell, except the Master of Chains's own, an Officer's or a Large unit's; an ally standing there is set aside until the Kobold falls. The Kobold inherits <strong>100% of the Master of Chains's HP and Attack</strong>, has <strong>50 Initiative</strong> and fights with a basic melee attack. Summoned Kobolds have no time limit and there is no limit to how many can be on the field."
+    },
+    {
+      "type": "active",
+      "name": "Summon Spider",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Summons a <strong>Darkness Spider</strong> on any allied cell, with the same rules as Summon Kobold. The Spider inherits <strong>100% of the Master of Chains's HP and Attack</strong>, has <strong>50 Initiative</strong> and uses <strong>Throw Web</strong>: <span class=\"dmg-phys\">Physical</span> damage equal to 100% of Attack to one enemy at any range, plus <span class=\"highlight-debuff\">Web Tangled</span> (-50% Initiative for 2 turns). No time limit, no limit to how many can be on the field."
+    },
+    {
+      "type": "passive",
+      "name": "Master Chains",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "At the start of its turn, if the Master of Chains has no summons on the field, it restores <strong>30 HP</strong> to itself; otherwise it restores <strong>30 HP</strong> to <strong>each</strong> of its own summons and removes all their debuffs. While it has no summons on the field, the Master of Chains takes <strong>30% less damage</strong>; while it has any, the damage it would take is split equally between the Master of Chains and each of its summons (1 summon: 50% each; 2 summons: a third each; and so on), damage over time included."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

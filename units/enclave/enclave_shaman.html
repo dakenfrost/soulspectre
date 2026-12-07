@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Shaman</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Shaman",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Officer (Support)",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Shaman"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Shaman coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 75,
+    "atk": 30,
+    "ini": 40
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Nature's Wrath / Nature's Embrace",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Either deals <span class=\"dmg-earth\">Earth</span> damage equal to <strong>100% of Attack</strong> to one enemy at any range, or heals one ally for <strong>100% of Attack</strong>."
+    },
+    {
+      "type": "active",
+      "name": "Mass Regrowth",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Heals the whole party for <strong>100% of Attack</strong> and grants \"Regrowth\" for 2 turns, which heals <strong>50% of Attack</strong> at the start of each of their turns."
+    },
+    {
+      "type": "passive",
+      "name": "Spirits' Protection",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "The forest spirits shield the party: allies take <strong>25% less</strong> direct <span class=\"dmg-phys\">Physical</span> damage."
+    },
+    {
+      "type": "ultimate",
+      "name": "Mana Torrent",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Deals <span class=\"dmg-primal\">Primal</span> damage equal to <strong>150% of Attack</strong> to all enemies and heals the whole party for <strong>150% of Attack</strong>."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Hexling</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Hexling",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Seekers of the Arcane - Tier 2",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Hexling"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Hexling coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 75,
+    "atk": 30,
+    "ini": 40
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Dark Wave",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-dark\">Dark</span> damage equal to <strong>100% of Attack</strong> to all enemies."
+    },
+    {
+      "type": "active",
+      "name": "Blood Curse",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-dark\">Dark</span> damage equal to <strong>100% of Attack</strong> to all enemies and afflicts them with <span class=\"highlight-debuff\">Blood Curse</span> for 2 turns, dealing <span class=\"dmg-poison\">Bio</span> damage equal to <strong>50% of Attack</strong> each turn."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

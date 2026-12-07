@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Excelsior</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Excelsior",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Edges of the Ancients - Tier 5",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Excelsior"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Excelsior coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 290,
+    "atk": 120,
+    "armor": "30%",
+    "ini": 55
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Bursting Blade",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>50% of Attack</strong> and <span class=\"dmg-fire\">Fire</span> damage equal to <strong>50% of Attack</strong> to one enemy (melee). This attack <strong>cannot be dodged</strong>."
+    },
+    {
+      "type": "active",
+      "name": "Spiked Stoneskin",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "For 2 turns, every hit the Excelsior takes is reduced by <strong>60 damage</strong>, and every melee <span class=\"dmg-phys\">Physical</span> hit reflects the damage taken back to the attacker, up to <strong>30</strong>."
+    },
+    {
+      "type": "passive",
+      "name": "Peerless Swordmastery",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Accuracy increased by <strong>10%</strong>. Every skill that deals direct damage has a <strong>5% chance</strong> to Stun (<span class=\"dmg-phys\">Physical</span>) each enemy hit for 1 turn."
+    },
+    {
+      "type": "ultimate",
+      "name": "Nova Blast",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Deals <span class=\"dmg-primal\">Primal</span> damage equal to <strong>100% of Attack</strong> to all enemies."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

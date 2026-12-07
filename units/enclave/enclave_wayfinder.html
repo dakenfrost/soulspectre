@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Wayfinder</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Wayfinder",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Watchers of the Woods - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Wayfinder"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Wayfinder coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 155,
+    "atk": 55,
+    "ini": 60
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Double Bow Shot",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Shoots one enemy <strong>twice</strong> (ranged), each arrow dealing <span class=\"dmg-phys\">Physical</span> damage equal to <strong>75% of Attack</strong>."
+    },
+    {
+      "type": "active",
+      "name": "Bow Flurry",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Shoots one enemy <strong>three times</strong> (ranged), each arrow dealing <span class=\"dmg-phys\">Physical</span> damage equal to <strong>75% of Attack</strong>."
+    },
+    {
+      "type": "passive",
+      "name": "Hit and Run",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "When the Wayfinder <strong>Guards</strong>, it also gains <strong>Stealth</strong> until its next turn. While in Stealth, it takes <strong>25% less</strong> damage."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

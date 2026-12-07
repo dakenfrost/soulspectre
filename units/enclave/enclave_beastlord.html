@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Beastlord</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Beastlord",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Keepers of the Spirits - Tier 5",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Beastlord"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Beastlord coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 150,
+    "atk": 75,
+    "ini": 35
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Summon Orc",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Summons a <strong>Orc Fighter</strong> on any allied cell, except the Beastlord's own, an Officer's or a Large unit's; an ally standing there is set aside until the Orc falls. The Orc inherits <strong>100% of the Beastlord's HP and Attack</strong>, has <strong>50 Initiative</strong> and fights with a basic melee attack. Summoned Orcs have no time limit and there is no limit to how many can be on the field."
+    },
+    {
+      "type": "active",
+      "name": "Summon Harpy",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Summons a <strong>Harpy</strong> on any allied cell, with the same rules as Summon Orc. The Harpy inherits <strong>100% of the Beastlord's HP and Attack</strong>, has <strong>50 Initiative</strong> and strikes from above: <span class=\"dmg-phys\">Physical</span> damage equal to 100% of Attack to one enemy at any range. No time limit, no limit to how many can be on the field."
+    },
+    {
+      "type": "passive",
+      "name": "Forged Pact",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "At the start of its turn, if the Beastlord has no summons on the field, it restores <strong>30 HP</strong> to itself; otherwise it restores <strong>30 HP</strong> to <strong>each</strong> of its own summons and removes all their debuffs. While it has no summons on the field, the Beastlord takes <strong>50% less damage</strong>; while it has any, the damage it would take is split equally between the Beastlord and each of its summons (1 summon: 50% each; 2 summons: a third each; and so on), damage over time included."
+    },
+    {
+      "type": "ultimate",
+      "name": "Summon Chimera",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Summons a <strong>Chimera</strong> (Large: it needs a whole allied column it can occupy, never the Beastlord's or an Officer's). The Chimera inherits <strong>150% of the Beastlord's HP and Attack</strong>, has <strong>50 Initiative</strong> and uses <strong>Chimera Claws</strong>: strikes one enemy twice (melee), each hit dealing <span class=\"dmg-phys\">Physical</span> damage equal to 50% of Attack. No time limit."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

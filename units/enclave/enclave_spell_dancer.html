@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Spell Dancer</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Spell Dancer",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Edges of the Ancients - Tier 3",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Spell Dancer"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Spell Dancer coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 175,
+    "atk": 40,
+    "ini": 55
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Fire Slash",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (melee), then <span class=\"dmg-fire\">Fire</span> damage equal to <strong>100% of Attack</strong>."
+    },
+    {
+      "type": "active",
+      "name": "Fire Burst",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-fire\">Fire</span> damage equal to <strong>100% of Attack</strong> to all enemies."
+    },
+    {
+      "type": "passive",
+      "name": "Magic Fencing",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Takes <strong>25% less</strong> direct magical damage (every element except Physical; damage over time is not reduced)."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

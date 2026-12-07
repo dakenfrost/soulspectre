@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Stalker</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Stalker",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Officer (Fighter)",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Stalker"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Stalker coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 120,
+    "atk": 25,
+    "ini": 60
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Twin Crippling Slash",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Strikes one enemy twice with daggers, dealing <span class=\"dmg-phys\">Physical</span> damage (melee). Each hit has a <strong>25% chance</strong> to apply \"Crippling\" for 2 turns, which reduces Initiative by 10."
+    },
+    {
+      "type": "active",
+      "name": "Shadow Assault",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Strikes one enemy twice at any range, dealing <span class=\"dmg-phys\">Physical</span> damage (counts as a melee strike). Then gains <strong>Stealth</strong> for 2 turns."
+    },
+    {
+      "type": "passive",
+      "name": "Sharp Edges",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Every <span class=\"dmg-phys\">Physical</span> hit of the party has a <strong>10% chance</strong> to inflict Bleeding for 1 turn, equal to <strong>25% of the attacker's Attack</strong>. Only the strongest Bleeding stays on a target."
+    },
+    {
+      "type": "ultimate",
+      "name": "Dance of Death",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Strikes one enemy <strong>five times</strong>, dealing <span class=\"dmg-phys\">Physical</span> damage (melee)."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

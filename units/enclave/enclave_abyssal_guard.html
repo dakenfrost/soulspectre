@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Abyssal Guard</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Abyssal Guard",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Edges of the Ancients - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Abyssal Guard"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Abyssal Guard coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 270,
+    "atk": 100,
+    "ini": 50
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Heavy Smash",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (melee). The impact has a <strong>10% chance</strong> to <span class=\"highlight-debuff\">Stun</span> the target for 1 turn."
+    },
+    {
+      "type": "active",
+      "name": "Skull Smash",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>50% of Attack</strong> to one enemy (melee) and applies <span class=\"highlight-debuff\">Stun</span> for 1 turn. The Stun always lands."
+    },
+    {
+      "type": "passive",
+      "name": "Hate Armor",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Every time the Abyssal Guard is hit by an attack skill (single-target or area; damage-over-time does not count), it gains <span class=\"highlight-buff\">Revenge</span> until the end of its next turn: <strong>+10 Attack</strong>, stacking up to <strong>5 times</strong> (+50 Attack)."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

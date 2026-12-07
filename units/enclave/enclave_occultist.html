@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Occultist</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Occultist",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Seekers of the Arcane - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Occultist"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Occultist coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 135,
+    "atk": 60,
+    "ini": 40,
+    "immunity": "Dark"
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Abyssal Blast",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-dark\">Dark</span> damage equal to <strong>100% of Attack</strong> to all enemies and leaves <span class=\"highlight-debuff\">Shadow Flame</span> on them for 2 turns, dealing <span class=\"dmg-dark\">Dark</span> damage equal to <strong>10% of Attack</strong> each turn."
+    },
+    {
+      "type": "active",
+      "name": "Void Corruption",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-dark\">Dark</span> damage equal to <strong>125% of Attack</strong> to all enemies and adds one additional stack of <span class=\"highlight-debuff\">Dark Exposure</span> to each of them."
+    },
+    {
+      "type": "passive",
+      "name": "Abyssal Corruptor",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Every skill the Occultist uses that deals damage (damage-over-time excluded) leaves <span class=\"highlight-debuff\">Dark Exposure</span> on each enemy hit for 2 turns: <strong>+5% <span class=\"dmg-dark\">Dark</span> damage taken</strong>, stacking up to <strong>5 times</strong> (+25%). If several units apply Dark Exposure, only the strongest one counts."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

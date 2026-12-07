@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Forest Shadow</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Forest Shadow",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Watchers of the Woods - Tier 5",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Forest Shadow"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Forest Shadow coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 200,
+    "atk": 120,
+    "ini": 60
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Poison Bow Shot",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (ranged) and inflicts <span class=\"highlight-debuff\">Poison</span> for 2 turns, dealing <strong>25% of Attack</strong> each turn."
+    },
+    {
+      "type": "active",
+      "name": "Primordial Arrow",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-primal\">Primal</span> damage equal to <strong>100% of Attack</strong> to one enemy (ranged). This attack <strong>cannot miss</strong>."
+    },
+    {
+      "type": "passive",
+      "name": "Phantom of the Leaves",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "When the Forest Shadow <strong>Guards</strong>, it also gains <strong>Stealth</strong>; while in Stealth it takes <strong>30% less</strong> damage. Its direct damage skills deal <strong>25% more</strong> damage to enemies poisoned by it."
+    },
+    {
+      "type": "ultimate",
+      "name": "Death Swamp",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Deals <span class=\"dmg-bio\">Bio</span> damage equal to <strong>50% of Attack</strong> to all enemies and inflicts <span class=\"highlight-debuff\">Poison</span> for 2 turns, dealing <strong>25% of Attack</strong> each turn."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

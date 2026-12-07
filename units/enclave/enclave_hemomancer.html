@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Hemomancer</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Hemomancer",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Seekers of the Arcane - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Hemomancer"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Hemomancer coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 240,
+    "atk": 50,
+    "ini": 60
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Blood Explosion",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Hurls a burst of blood at the enemy lines, dealing <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to all enemies."
+    },
+    {
+      "type": "active",
+      "name": "Blood Exchange",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals no damage. The Hemomancer gains one additional stack of <span class=\"highlight-debuff\">Anemia</span> (never above its own stack limit), then swaps its Anemia stacks with one enemy at any range (up to 5 each). Enemies protected from <span class=\"dmg-dark\">Dark</span> or <span class=\"dmg-poison\">Bio</span> receive only half the stacks, rounded up; enemies immune to Dark or Bio, Bosses and Large or bigger enemies are unaffected."
+    },
+    {
+      "type": "passive",
+      "name": "Advanced Blood Magic",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Every skill the Hemomancer uses inflicts one stack of <span class=\"highlight-debuff\">Anemia</span> on itself. Each stack reduces <strong>maximum HP by 10%</strong> (current HP included). Advanced Blood Magic can inflict up to <strong>5 stacks</strong> (-50%). Anemia lasts for the whole battle. When stacks are removed, maximum HP is restored but lost HP is not."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

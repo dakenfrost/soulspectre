@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Theurgist</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Theurgist",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Seekers of the Arcane - Tier 3",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Theurgist"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Theurgist coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 110,
+    "atk": 40,
+    "ini": 45
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Quake Pulse",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-earth\">Earth</span> damage equal to <strong>100% of Attack</strong> to all enemies."
+    },
+    {
+      "type": "active",
+      "name": "Shatter",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-earth\">Earth</span> damage equal to <strong>100% of Attack</strong> to all enemies and applies <strong>Shattered Armor</strong> for 2 turns: <strong>-20% Armor</strong>."
+    },
+    {
+      "type": "passive",
+      "name": "Conjured Armor",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "A conjured ward gives <strong>20% Armor</strong> against <span class=\"dmg-phys\">Physical</span> attacks."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

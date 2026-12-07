@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Sentry</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Sentry",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Watchers of the Woods - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Sentry"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Sentry coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 180,
+    "atk": 80,
+    "ini": 60
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Bow Shot",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (ranged)."
+    },
+    {
+      "type": "active",
+      "name": "Enhance Arrow",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Switches the element of Bow Shot: <span class=\"dmg-phys\">Physical</span> &rarr; <span class=\"dmg-frost\">Ice</span> &rarr; <span class=\"dmg-air\">Air</span> &rarr; <span class=\"dmg-phys\">Physical</span>. <strong>Does not end the turn</strong> and has <strong>no cooldown</strong>."
+    },
+    {
+      "type": "passive",
+      "name": "Enhanced Arrows",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Ending a turn without switching the arrow's element grants <strong>Tuned Arrow</strong>: Bow Shot deals <strong>25% more</strong> damage. It does not stack and is lost when the element is switched."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

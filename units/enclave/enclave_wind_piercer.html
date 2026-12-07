@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Wind Piercer</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Wind Piercer",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Officer (Ranged)",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Wind Piercer"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Wind Piercer coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 80,
+    "atk": 30,
+    "ini": 60
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Windblast Arrow",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (ranged), then <span class=\"dmg-air\">Air</span> damage equal to <strong>50% of Attack</strong> to the enemies adjacent to it (cross shape)."
+    },
+    {
+      "type": "active",
+      "name": "Arrow Rain",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>50% of Attack</strong> to all enemies."
+    },
+    {
+      "type": "passive",
+      "name": "Blessing of the Wind",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "The Wind Piercer's skills <strong>cannot be dodged</strong>. The whole party gains <strong>+15% Dodge</strong> against ranged <span class=\"dmg-phys\">Physical</span> skills."
+    },
+    {
+      "type": "ultimate",
+      "name": "Hurricane Arrow",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong>, then <span class=\"dmg-air\">Air</span> damage equal to <strong>100% of Attack</strong>, to every enemy in the target's column."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

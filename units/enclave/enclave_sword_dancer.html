@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Sword Dancer</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Sword Dancer",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Edges of the Ancients - Tier 2",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Sword Dancer"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Sword Dancer coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 145,
+    "atk": 50,
+    "ini": 55
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Slash",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (melee)."
+    },
+    {
+      "type": "active",
+      "name": "Evasive Wide Slash",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "A sweeping arc: deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>50% of Attack</strong> to the target and every enemy in its row (melee). Then gains <strong>+50% Dodge</strong> until its next turn."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

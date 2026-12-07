@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Thornguard</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Thornguard",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Edges of the Ancients - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Thornguard"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Thornguard coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 245,
+    "atk": 100,
+    "armor": "30%",
+    "ini": 50
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Severing Slash",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (melee) and reduces its Initiative by <strong>15</strong> for 1 turn."
+    },
+    {
+      "type": "active",
+      "name": "Thornskin",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "For 2 turns, every hit the Thornguard takes is reduced by <strong>40 damage</strong>, and every melee <span class=\"dmg-phys\">Physical</span> hit reflects the damage taken back to the attacker, up to <strong>20</strong>."
+    },
+    {
+      "type": "passive",
+      "name": "Superior Block Mastery",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Every <span class=\"dmg-phys\">Physical</span> hit taken has a <strong>40% chance</strong> to be blocked, reducing its damage by <strong>30%</strong>."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

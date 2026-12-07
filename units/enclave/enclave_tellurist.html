@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Tellurist</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Tellurist",
+  "faction": "Elven Enclave",
+  "subtitle": "Wood Elves - Seekers of the Arcane - Tier 4",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Tellurist"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Tellurist coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 145,
+    "atk": 50,
+    "ini": 45
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Quake Pulse",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-earth\">Earth</span> damage equal to <strong>100% of Attack</strong> to all enemies."
+    },
+    {
+      "type": "active",
+      "name": "Mighty Shatter",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-earth\">Earth</span> damage equal to <strong>100% of Attack</strong> to all enemies and applies <strong>Shattered Armor</strong> for 2 turns: <strong>-30% Armor</strong>."
+    },
+    {
+      "type": "passive",
+      "name": "Conjured Earth Armor",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "A conjured ward of stone gives <strong>30% Armor</strong> against <span class=\"dmg-phys\">Physical</span> attacks."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>

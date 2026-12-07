@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOULSPECTRE | Black Hound</title>
+
+    <link rel="stylesheet" href="../../system/unit-page.css">
+    <link rel="stylesheet" href="../../system/global_nav.css">
+</head>
+<body>
+
+<div id="bg-image"></div>
+<div id="overlay"></div>
+
+<script type="application/json" id="unit-data">
+{
+  "name": "Black Hound",
+  "faction": "Elven Enclave",
+  "subtitle": "Dark Elves - Watchers of the Woods - Tier 5",
+  "accent": "#c5e1a5",
+  "bgImage": "../../img/banners/banner_elven.png",
+  "breadcrumbs": [
+    {
+      "href": "../../index.html",
+      "label": "Home"
+    },
+    {
+      "href": "../../factions/index.html",
+      "label": "Factions"
+    },
+    {
+      "label": "Elven Enclave"
+    },
+    {
+      "label": "Black Hound"
+    }
+  ],
+  "combat": [
+    "../../img/banners/banner_faction_enclave.png"
+  ],
+  "bio": {
+    "title": "Placeholder",
+    "paragraphs": [
+      "Biography of the Black Hound coming soon."
+    ]
+  },
+  "stats": {
+    "hp": 220,
+    "atk": 100,
+    "ini": 60
+  },
+  "skills": [
+    {
+      "type": "base",
+      "name": "Hooking Harpoon Shot",
+      "icon": "../../img/base_base_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>100% of Attack</strong> to one enemy (ranged). Has a <strong>30% chance</strong> to apply the <span class=\"dmg-phys\">Physical</span> debuff <span class=\"highlight-debuff\">Pinned Down</span> for 1 turn (the target cannot use melee skills) and a <strong>25% chance</strong> to inflict <span class=\"highlight-debuff\">Bleeding</span> for 2 turns, dealing <span class=\"dmg-poison\">Bio</span> damage equal to <strong>25% of Attack</strong> each turn."
+    },
+    {
+      "type": "active",
+      "name": "Sharp Bolas Net",
+      "icon": "../../img/base_active_skill.png",
+      "desc": "Deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>50% of Attack</strong> to one enemy (ranged), entangles it in a net for 1 turn so it cannot use <span class=\"dmg-phys\">Physical</span> skills, melee or ranged, and inflicts <span class=\"highlight-debuff\">Bleeding</span> for 2 turns, dealing <span class=\"dmg-poison\">Bio</span> damage equal to <strong>50% of Attack</strong> each turn. The net always lands, but has no effect on Bosses and Large or bigger enemies; the Bleeding works on them."
+    },
+    {
+      "type": "passive",
+      "name": "Trapping Master",
+      "icon": "../../img/base_passive_skill.png",
+      "desc": "Every skill the Black Hound uses also applies the <span class=\"dmg-phys\">Physical</span> debuff <span class=\"highlight-debuff\">Trapping Wire</span> to the target for 2 turns: <strong>-10 Initiative</strong> (minimum 10), stacking up to <strong>3 times</strong> (-30); a new hit at full stacks only refreshes the duration. Enemies suffering <span class=\"highlight-debuff\">Bleeding</span> inflicted by the Black Hound deal <strong>20% less damage</strong>."
+    },
+    {
+      "type": "ultimate",
+      "name": "Release Traps",
+      "icon": "../../img/base_ultimate_skill.png",
+      "desc": "Springs the traps set across the enemy field: deals <span class=\"dmg-phys\">Physical</span> damage equal to <strong>50% of Attack</strong> to all enemies (Unavoidable) and applies the <span class=\"dmg-phys\">Physical</span> debuff <span class=\"highlight-debuff\">Pinned Down</span> for 1 turn (the target cannot use melee skills) to all of them. Pinned Down has no effect on Bosses and Large or bigger enemies."
+    }
+  ]
+}
+</script>
+<script src="../../system/unit-renderer.js" ></script>
+
+</body>
+</html>
